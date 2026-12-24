@@ -57,3 +57,10 @@ pip install -r requirements.txt
 2. Open the Jupyter notebook in Google Colab.
 3. Load the dataset from the data folder.
 4. Run the notebook cells to reproduce the analysis and visualizations.
+
+
+## Live Dashboard
+
+Explore the interactive Retail Sales EDA & Insights Dashboard:
+
+[Open Live Dashboard]([https://retail-sales-eda-insights-kj2gsk8kqwbnnndzhivz5ap.streamlit.app/](https://retail-sales-eda-insights-kj2gsk8kqwbnndzhivz5ap.streamlit.app/))
